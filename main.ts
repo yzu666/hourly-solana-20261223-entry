@@ -1,5 +1,9 @@
 // Hourly Solana momentum rotator for agent-fun/bars-replay/v1.
 //
+// Determinism note: replies depend only on the hello/batch lines received
+// on stdin, in order. The same bar sequence always yields the same orders,
+// which is what the grader's two identical runs require.
+//
 // The hello message defines the universe and caps; every batch carries one hourly
 // bar per symbol (usually) and the account after fills. Orders decided on a bar
 // fill at the next bar's open, and sell proceeds cannot fund buys in the same
